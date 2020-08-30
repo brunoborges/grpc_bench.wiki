@@ -2,6 +2,7 @@
 2020-09-29
 
 # Benchmark Results
+```
 --------------------------------------------------------------------------------------------------------------------------------
 | name               |   req/s |   avg. latency |        90 % in |        95 % in |        99 % in | avg. cpu |   avg. memory |
 --------------------------------------------------------------------------------------------------------------------------------
@@ -33,6 +34,7 @@
 | ruby_grpc          |    2747 |       18.10 ms |       20.97 ms |       21.47 ms |       23.03 ms |  135.85% |     17.97 MiB |
 | crystal_grpc       |    2029 |       24.52 ms |       44.16 ms |       44.39 ms |       47.74 ms |   16.98% |       5.6 MiB |
 --------------------------------------------------------------------------------------------------------------------------------
+```
 
 # Benchmark Configuration Parameters
  - GRPC_BENCHMARK_DURATION=5m
@@ -45,6 +47,7 @@
  - GRPC_REQUEST_PAYLOAD=100B
 
 # Machine
+```
 Architecture:        x86_64
 CPU op-mode(s):      32-bit, 64-bit
 Byte Order:          Little Endian
@@ -68,11 +71,13 @@ L1d cache:           32K
 L1i cache:           32K
 L2 cache:            256K
 L3 cache:            10240K
+```
 
 # Memory
 16 GB RAM
 
 # Docker
+```
 Client:
  Version:           19.03.6
  API version:       1.40
@@ -100,3 +105,4 @@ Server:
  docker-init:
   Version:          0.18.0
   GitCommit:        
+```
